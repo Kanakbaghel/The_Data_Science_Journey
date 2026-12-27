@@ -116,7 +116,7 @@ getwd() # Current Working directory
 path <- "/cloud/project/03. RStudio/Notebooks"
 
 # changing the working directory
-setwd('path')
+# setwd('path')
 
 # loading the data
 retail <- read.csv('df.csv')

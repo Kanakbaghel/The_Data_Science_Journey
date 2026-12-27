@@ -1,3 +1,6 @@
+# Basic commands
+
+````python
 >>> a = ['a', 'b', 'c', 'd', 'e']
 >>> for index, item in enumerate(a): print index, item # enumerate function will generate an index for the item + item it self. 
 ...
@@ -79,3 +82,4 @@ Or alternatively, simply:
 
 >>> [row[1] for row in A]
 [2, 6]
+````

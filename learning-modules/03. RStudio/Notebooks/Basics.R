@@ -2,17 +2,17 @@
 getwd() # current working directory 
 
 # location of mydata
-path <- "..." # change the path as per your directory 
+# Run this script from the Notebooks folder (RStudio: Session > Set Working Directory > To Source File Location)
 
 # changing the working directory
-setwd(path)
+# setwd('your/folder')
 
 # checking the directory 
 getwd()
 
 # loading the dataxxxxxxxxx`
 
-retail <- read.csv('Online_Retail.csv')
+retail <- read.csv('../Datasets/Online_Retail(in).csv')
 
 library(lubridate)
 

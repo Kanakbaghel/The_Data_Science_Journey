@@ -7,6 +7,9 @@
 # Option 2 :
 # 1. Using environment
 
+# Run this script from the Notebooks folder (RStudio: Session > Set Working Directory > To Source File Location)
+titanic_2_ <- read.csv('../Datasets/titanic (2).csv')
+
 head(titanic_2_)
 
 # Checking up on data

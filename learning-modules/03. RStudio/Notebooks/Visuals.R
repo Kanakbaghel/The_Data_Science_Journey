@@ -1,3 +1,6 @@
+# Run this script from the Notebooks folder (RStudio: Session > Set Working Directory > To Source File Location)
+houseprice <- read.csv('../Datasets/houseprice.csv', check.names = FALSE)
+
 # Correlation :
 View(houseprice)
 

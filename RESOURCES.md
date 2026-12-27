@@ -265,3 +265,7 @@
 - [python github projects - Collect and classify python projects on Github](https://github.com/checkcheckzz/python-github-projects)
 - [python reference - Useful functions, tutorials, and other Python-related things](https://github.com/rasbt/python_reference)
 - [pythonidae - Curated decibans of scientific programming resources in Python](https://github.com/svaksha/pythonidae)
+## Credits
+
+- Several link lists above come from [ujjwalkarn](https://github.com/ujjwalkarn) on GitHub.
+- `Misc/data_science_hacks.ipynb` is based on a Kaggle notebook by [prashant111](https://www.kaggle.com/prashant111).
