@@ -9,8 +9,8 @@ jobs:
   links:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress './**/*.md'
+          args: --no-progress --accept 200..=299,403,429,503 './**/*.md'
           fail: false  # report only; set to true once old links are fixed

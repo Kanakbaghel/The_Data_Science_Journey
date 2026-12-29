@@ -130,7 +130,6 @@ flowchart LR
 ---
 <br/>
 
-<img src="assets/divider_sparkle.gif" width="100%" height="2" alt="Sparkling pastel divider">
 
 <p align="center"> What we Learn....! </p>
 
