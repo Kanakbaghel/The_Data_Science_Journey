@@ -217,3 +217,5 @@ __marimo__/
 # notebook cache files
 *.npy
 *.faiss
+
+*.db
