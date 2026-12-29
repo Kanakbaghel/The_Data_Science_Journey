@@ -12,7 +12,7 @@ My structured learning repo for data science: notes, notebooks, scripts and data
 | 04 | [SQL](learning-modules/04.%20SQL) | Basics, joins, constraints, functions |
 | 05 | [Power BI](learning-modules/05.%20PowerBI) | Datasets and an inventory dashboard |
 | 06 | [Machine Learning](learning-modules/06.%20Machine%20Learning) | Preprocessing, regression, classification, evaluation, ensembles, unsupervised learning |
-| 07 | [Deep Learning](learning-modules/07.%20Deep%20Learning) | In progress |
+| 07 | [Deep Learning](learning-modules/07.%20Deep%20Learning) | ANN, CNN, RNN/LSTM, Transformers |
 | 08 | [GenAI](learning-modules/08.%20GenAI) | In progress |
 
 Also here: [cheat sheets](CheatSheets) and [curated learning links](RESOURCES.md).
