@@ -213,3 +213,7 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 .Rproj.user
+
+# notebook cache files
+*.npy
+*.faiss
