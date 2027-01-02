@@ -1,0 +1,21 @@
+name: MLOps tests
+on:
+  push:
+    paths: ['learning-modules/09. MLOps/**', '.github/workflows/mlops.yml']
+  pull_request:
+    paths: ['learning-modules/09. MLOps/**']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: learning-modules/09. MLOps
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q

@@ -14,6 +14,7 @@ My structured learning repo for data science: notes, notebooks, scripts and data
 | 06 | [Machine Learning](learning-modules/06.%20Machine%20Learning) | Preprocessing, regression, classification, evaluation, ensembles, unsupervised learning |
 | 07 | [Deep Learning](learning-modules/07.%20Deep%20Learning) | ANN, CNN, RNN/LSTM, Transformers |
 | 08 | [GenAI](learning-modules/08.%20GenAI) | In progress |
+| 09 | [MLOps](learning-modules/09.%20MLOps) | Training, API, tests, Docker, CI |
 
 Also here: [cheat sheets](CheatSheets) and [curated learning links](RESOURCES.md).
 
